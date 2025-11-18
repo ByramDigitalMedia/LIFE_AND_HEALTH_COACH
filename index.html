@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Life & Health Coach | Welcome</title>
+
+    <!-- SEO Meta Tags -->
+    <meta name="description"
+        content="Transform your life with personalized health and life coaching. Achieve your goals, build healthy habits, and gain support and accountability for lasting success.">
+    <meta name="keywords"
+        content="life coach, health coach, personal growth, goal setting, accountability, habit building, wellness, mindset coaching, lifestyle transformation, health and wellness coaching">
+    <meta name="author" content="BDM JP">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph / Social Media -->
+    <meta property="og:title" content="Life & Health Coach | Achieve Your Goals & Transform Your Life">
+    <meta property="og:description"
+        content="Personalized coaching to help you set goals, build habits, overcome challenges, and maintain motivation for lasting change.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.yourwebsite.com/">
+    <meta property="og:image" content="https://www.yourwebsite.com/images/bird.jpg">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Life & Health Coach | Achieve Your Goals & Transform Your Life">
+    <meta name="twitter:description"
+        content="Personalized coaching to help you set goals, build habits, overcome challenges, and maintain motivation.">
+    <meta name="twitter:image" content="https://www.yourwebsite.com/images/bird.jpg">
+
+    <link rel="stylesheet" href="style.css">
+    <!-- CREATED: NOV 17 2025
+ AUTHOR: BDM JP
+-->
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <nav class="nav-container">
+            <a href="#home" class="logo-container">
+                <img src="images/bird.jpg" alt="img">
+
+                <!-- <svg class="logo-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#FF6B6B" />
+                            <stop offset="100%" style="stop-color:#7FFFD4" />
+                        </linearGradient>
+                    </defs>
+
+                    
+                <circle cx="50" cy="50" r="45" fill="url(#logoGradient)" opacity="0.15" />
+
+               
+                <text x="50" y="50" text-anchor="middle" dominant-baseline="middle" font-size="50" font-weight="700"
+                    fill="url(#logoGradient)" font-family="sans-serif">
+                    
+                </text>
+                </svg> -->
+
+                <span class="logo-text">Life & Health Coach</span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#services" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero Section with Slider -->
+    <section id="home" class="hero">
+        <div class="slider-container">
+            <div class="progress-ring">
+                <div class="progress-bar" id="progressBar"></div>
+            </div>
+
+            <div class="slider-stage" id="sliderStage"></div>
+            <!-- You can edit slider images in JS file -->
+            <!-- Edit templatemo-sleeky-scripts.js for image path / image filenames -->
+            <div class="text-overlay" id="textOverlay">
+                <h2 class="slide-title" id="slideTitle">My Coaching</h2>
+                <p class="slide-description" id="slideDescription">My coaching empowers personal growth through
+                    guidance, accountability, motivation, and sustainable lifestyle habits.</p>
+            </div>
+
+            <button class="nav-arrow prev" id="prevArrow" aria-label="Previous"></button>
+            <button class="nav-arrow next" id="nextArrow" aria-label="Next"></button>
+
+            <div class="controls">
+                <button class="control-btn play-pause-btn" id="playPauseBtn" title="Play/Pause">
+                    <span class="play-icon"></span>
+                    <span class="pause-icon"></span>
+                </button>
+            </div>
+
+            <div class="dots" id="dots"></div>
+            <div class="thumbnails-container" id="thumbnails"></div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section services">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">My Techniques</h2>
+                <p class="section-subtitle">I can help you formulate goals, build habits, boost confidence, support
+                    mindset shifts, and encourage lasting wellness.</p>
+            </div>
+
+            <div class="services-container">
+                <div class="services-tabs">
+                    <div class="service-tab active" data-service="photography">
+                        <span class="service-tab-icon">📸</span>
+                        <h3>Goal-Setting</h3>
+                        <p>Define and achieve objectives</p>
+                    </div>
+
+                    <div class="service-tab" data-service="expeditions">
+                        <span class="service-tab-icon">🏔️</span>
+                        <h3>Behavioral Change</h3>
+                        <p>Develop sustainable habits</p>
+                    </div>
+
+                    <div class="service-tab" data-service="prints">
+                        <span class="service-tab-icon">🎨</span>
+                        <h3>Support & Accountability</h3>
+                        <p>Motivation, encouragement, and follow-up</p>
+                    </div>
+                </div>
+
+
+                <div class="services-content">
+                    <div class="service-content active" id="photography">
+                        <div class="service-content-icon">📸</div>
+                        <h2>Goal-Setting</h2>
+                        <p>With the guidance of a health and life coach, we help you create a structured goal-setting
+                            plan that clarifies your vision, identifies priorities, and tracks progress every step of
+                            the way.</p>
+                        <p>Our approach combines personalized strategies, motivational support, and accountability to
+                            help you overcome obstacles and achieve meaningful, lasting change.</p>
+                        <ul class="service-features">
+                            <li>Clear, actionable goal-setting tailored to your life and health</li>
+                            <li>Step-by-step planning to ensure consistent progress</li>
+                            <li>Support and accountability to stay motivated</li>
+                            <li>Techniques for building sustainable healthy habits</li>
+                            <li>Personalized strategies to overcome challenges and obstacles</li>
+                        </ul>
+                    </div>
+
+                    <div class="service-content" id="expeditions">
+                        <div class="service-content-icon">🏔️</div>
+                        <h2>Behavioral Change</h2>
+                        <p>Transform your life through multi-day personalized coaching experiences designed to help you
+                            reach new heights in health, mindset, and personal growth. Our certified health and life
+                            coaches guide you safely through challenges, helping you achieve breakthroughs you never
+                            thought possible.</p>
+                        <p>Each coaching experience is tailored for small groups of up to 3 participants, providing
+                            individual attention, structured support, and access to tools that empower lasting change.
+                        </p>
+                        <ul class="service-features">
+                            <li>Certified health and life coaching expertise</li>
+                            <li>Personalized strategies for physical, mental, and emotional well-being</li>
+                            <li>Real-time support and accountability</li>
+                            <li>Proven frameworks for stress management and resilience</li>
+                            <li>Exclusive small-group sessions for focused growth</li>
+                        </ul>
+                    </div>
+
+                    <div class="service-content" id="prints">
+                        <div class="service-content-icon">🎨</div>
+                        <h2>Support & Accountability</h2>
+                        <p>Personalized coaching programs designed to keep you accountable on your journey to better
+                            health, balanced living, and meaningful life goals. Every step is tracked and guided to
+                            ensure you stay on course.</p>
+                        <p>Each program includes detailed progress tracking: daily habits, milestone achievements,
+                            mindset reflections, and actionable strategies tailored to your unique goals.</p>
+                        <ul class="service-features">
+                            <li>Small, focused coaching groups for personalized attention</li>
+                            <li>One-on-one accountability check-ins with your coach</li>
+                            <li>Custom goal-setting and progress tracking tools</li>
+                            <li>Structured frameworks for lasting behavior change</li>
+                            <li>Flexible sessions tailored to your lifestyle and objectives</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">Contact me as your life and health coach to achieve your goals, build
+                    healthy habits, stay motivated, and transform your life.</p>
+            </div>
+
+            <div class="contact-content">
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" placeholder="Your Message..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="submit-btn">Send Message</button>
+                    </form>
+                </div>
+
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div class="contact-details">
+                            <h4>Location</h4>
+                            <p>SeaView, NJ</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">📞</div>
+                        <div class="contact-details">
+                            <h4>Phone </h4>
+                            <p> (973) 349-6522</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">✉️</div>
+                        <div class="contact-details">
+                            <h4>Email Address</h4>
+                            <p>contact@ByramDigitalMedia.com</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">🕐</div>
+                        <div class="contact-details">
+                            <h4>Business Hours</h4>
+                            <p>Monday - Friday: 9:00 AM - 6:00 PM<br>Weekend by appointment</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <img src="images/bird.jpg" alt="img">
+                        <span class="footer-logo-text">Life & Health Coach</span>
+                    </div>
+                    <p class="footer-description">I help clients set goals, build healthy habits, overcome challenges,
+                        stay motivated, and create balanced routines that support their well-being, personal growth, and
+                        overall life satisfaction.</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link">📘</a>
+                        <a href="#" class="social-link">📷</a>
+                        <a href="#" class="social-link">🐦</a>
+                        <a href="#" class="social-link">💼</a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <div class="footer-links">
+                        <a href="#" class="footer-link">Goal-Setting</a>
+                        <a href="#" class="footer-link">Behavioral Change</a>
+                        <a href="#" class="footer-link">Support & Accountability</a>
+
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <div class="footer-links">
+                        <a href="#" class="footer-link">About Me</a>
+                        <a href="#" class="footer-link">My Story</a>
+                        <a href="#" class="footer-link">Careers</a>
+                        <a href="#" class="footer-link">Press</a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <div class="footer-links">
+                        <a href="#" class="footer-link">Help Center</a>
+                        <a href="#" class="footer-link">Privacy Policy</a>
+                        <a href="#" class="footer-link">Terms of Service</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="footer-copyright">
+                    Copyright © <span id="year"></span> Life & Health Coach
+                </div>
+                <div class="footer-credits">
+                    Try <a href="https://timermo.com" rel="nofollow" target="_blank">Your Timer</a>
+                    | Designed by <a href="https://byramdigitalmedia.com" target="_blank"
+                        rel="noopener nofollow">BDM</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
